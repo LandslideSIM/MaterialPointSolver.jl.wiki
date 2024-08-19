@@ -1,1 +1,1 @@
-_⛰️Risk Group | Université de Lausanne (UNIL)_
+_⛰️ Risk Group | Université de Lausanne (UNIL) 🇨🇭_

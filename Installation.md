@@ -53,7 +53,7 @@ Please enter julia `Pkg` mode by press <kbd>]</kbd> and then <kbd>enter</kbd> :
 (@v1.10) pkg> rm MaterialPointSolver
 ```
 
-## 05. Use more backends
+## 05. More backends
 
 If you want to use GPUs from Nvidia, AMD, Apple or Intel, please install the follows:
 

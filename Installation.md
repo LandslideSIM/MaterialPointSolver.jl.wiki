@@ -71,4 +71,31 @@ Take CUDA.jl as an example, it will download CUDA Toolkit by itself (if you didn
 
 ```julia
 (@v1.10) pkg> test CUDA
+┌ Info: System information:
+│ CUDA runtime 12.5, artifact installation
+│ CUDA driver 12.6
+│ NVIDIA driver 550.54.15, originally for CUDA 12.4
+│ 
+│ CUDA libraries: 
+│ - CUBLAS: 12.5.3
+│ - CURAND: 10.3.6
+│ - CUFFT: 11.2.3
+│ - CUSOLVER: 11.6.3
+│ - CUSPARSE: 12.5.1
+│ - CUPTI: 2024.2.1 (API 23.0.0)
+│ - NVML: 12.0.0+550.54.15
+│ 
+│ Julia packages: 
+│ - CUDA: 5.4.3
+│ - CUDA_Driver_jll: 0.9.2+0
+│ - CUDA_Runtime_jll: 0.14.1+0
+│ 
+│ Toolchain:
+│ - Julia: 1.10.4
+│ - LLVM: 15.0.7
+│ 
+│ 1 device:
+└   0: NVIDIA GH200 480GB (sm_90, 94.498 GiB / 95.577 GiB available)
+
+...
 ```

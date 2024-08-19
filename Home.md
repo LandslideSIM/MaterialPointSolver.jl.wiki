@@ -1,4 +1,4 @@
-## 🎉 Welcome to the MaterialPointSolver.jl wiki!
+## 🎉 Welcome to the MaterialPointSolver.jl documentation!
 
 ![icegif-1456](https://github.com/user-attachments/assets/f444188c-48b5-40c3-a418-fdcb05e8e664)
 

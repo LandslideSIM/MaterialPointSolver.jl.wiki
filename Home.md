@@ -10,4 +10,6 @@ We aim to leverage Julia's strengths to develop a `high-performance`, `backend-a
 > [!TIP]
 > This package is currently under development, please file an [issue](https://github.com/LandslideSIM/MaterialPointSolver.jl/issues) or start a [discussion](https://github.com/LandslideSIM/MaterialPointSolver.jl/discussions) if you have any problem.😊
 
+---
+
 ![icegif-1456](https://github.com/user-attachments/assets/f444188c-48b5-40c3-a418-fdcb05e8e664)

@@ -67,7 +67,7 @@ If you want to use GPUs from Nvidia, AMD, Apple or Intel, please install the fol
 
 Please go to their documentation pages if you have any questions during the installation.
 
-Take CUDA.jl as an example, it will download CUDA Toolkit by itself (if you didn't choose the local CUDA toolkit). You can use this to check if CUDA.jl is ready on your system:
+Taking CUDA.jl as an example, it will download CUDA Toolkit by itself (if you didn't choose the local CUDA toolkit). You can use this to check if CUDA.jl is ready on your system:
 
 ```julia
 (@v1.10) pkg> test CUDA

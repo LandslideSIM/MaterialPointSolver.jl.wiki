@@ -30,13 +30,18 @@
 > ```
 > Once you can see above, it means you can access julia successfully.
 
-## 02. Add package
+## 02. Add/Remove package
 
 Please enter julia `Pkg` mode by press <kbd>]</kbd> and then <kbd>enter</kbd> :
 
 ```julia
 julia> ]
 (@1.10) Pkg> add MaterialPointSolver
+```
+
+Use this to remove the package:
+```julia
+(@v1.10) pkg> rm MaterialPointSolver
 ```
 
 ## 03. Update package
@@ -47,13 +52,7 @@ Please enter julia `Pkg` mode by press <kbd>]</kbd> and then <kbd>enter</kbd> :
 (@v1.10) pkg> up
 ```
 
-## 04. Remove pacakge
-
-```julia
-(@v1.10) pkg> rm MaterialPointSolver
-```
-
-## 05. More backends
+## 04. More backends
 
 If you want to use GPUs from Nvidia, AMD, Apple or Intel, please install the follows:
 

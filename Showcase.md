@@ -1,5 +1,5 @@
 > [!TIP]
-> Please make sure you can run Julia in Jupyter lab/notebook.
+> Please make sure you can run Julia in Jupyter lab/notebook. [click here](https://github.com/JuliaLang/IJulia.jl)
 
 We currently don't have time to maintain the recommended documentation deployment method suggested by Julia, but through the paper and examples provided here, everyone should be able to get started quickly.
 

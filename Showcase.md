@@ -5,7 +5,7 @@ We currently don't have time to maintain the recommended documentation deploymen
 
 We have selected a few representative examples. By using Jupyter, you can closely examine how to build an MPM case. By patiently tweaking the parameters, you can observe the differences.
 
-- 2D collapse
-- 3D collapse
-- 2D discs collision
-- wish card
+### 2D collapse
+### 3D collapse
+### 2D discs collision
+### wish card

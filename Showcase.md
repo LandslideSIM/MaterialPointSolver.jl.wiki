@@ -8,4 +8,4 @@ We have selected a few representative examples. By using Jupyter, you can closel
 ## 01. 2D collapse
 ## 02. 3D collapse
 ## 03. 2D discs collision
-## 04. wish card
+## 04. Wish card

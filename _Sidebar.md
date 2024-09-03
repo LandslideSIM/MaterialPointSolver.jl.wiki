@@ -16,4 +16,7 @@
 * [04. Wish card](https://github.com/LandslideSIM/MaterialPointSolver.jl/wiki/Showcase#04-wish-card)
 
 
-# [Others](https://github.com/LandslideSIM/MaterialPointSolver.jl/wiki/Home)
+# [Others](https://github.com/LandslideSIM/MaterialPointSolver.jl/wiki/Others)
+
+* [01. Julia resources](https://github.com/LandslideSIM/MaterialPointSolver.jl/wiki/Others#julia-resources)
+* [02. GPU computing](https://github.com/LandslideSIM/MaterialPointSolver.jl/wiki/Others#gpu-computing-in-julia)

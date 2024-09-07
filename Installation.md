@@ -46,7 +46,7 @@ Use this to remove the package:
 
 ## 03. Update package
 
-Please enter julia `Pkg` mode by press <kbd>]</kbd> and then <kbd>enter</kbd> :
+Please enter julia `Pkg` mode by pressing <kbd>]</kbd> and then <kbd>enter</kbd> :
 
 ```julia
 (@v1.10) pkg> up

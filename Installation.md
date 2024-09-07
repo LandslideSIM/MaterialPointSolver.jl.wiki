@@ -1,7 +1,7 @@
 ## 01. Julia ENV
 
 > [!CAUTION]
-> Before we install this pacakge, please make sure you can access julia env, check [here](https://julialang.org/downloads/) for more details of the julia installation.
+> Before we install this pacakge, please make sure you can access julia env, check [here](https://julialang.org/downloads/) for more details.
 > ```bash
 > PS C:\Users\zenan> julia
 >                _
